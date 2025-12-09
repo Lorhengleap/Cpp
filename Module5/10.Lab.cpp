@@ -23,7 +23,7 @@ int getValidatedInteger(const std::string &prompt)
                 }
             }
             int value = std::stoi(temp);
-            if(value < 0){
+            if(value <= 0){
                 cout << "How are you not born yet? \n";
             }
             if(value > 0){
