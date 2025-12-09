@@ -1,3 +1,5 @@
+/*5.Create a program by modifying the solution from Question 4 to display the entered number and
+the squared value of the number as seen in the sample program output given below:*/
 #include <cmath>
 #include <iostream>
 using namespace std;

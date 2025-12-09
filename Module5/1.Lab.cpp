@@ -1,4 +1,5 @@
-// 1. Write a program to print "Hello, World!" to the console.
+/*1.Create a program that displays the phrase “Hello Future Hackers!” and then displays “Welcome
+to Lab Week2”.*/
 #include <iostream>
 using namespace std;
 int main() {

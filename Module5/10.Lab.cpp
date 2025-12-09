@@ -1,4 +1,5 @@
-
+/*10.Create a program that requests for the user’s age and determine if he/she can vote. (In
+Malaysia, age limit to become a voter is 18 years old and above)*/
 #include <iostream>
 using namespace std;
 int getValidatedInteger(const std::string &prompt)

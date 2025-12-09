@@ -1,6 +1,5 @@
-// 9. Take the base and height of a triangle and calculate its area
+// 9.Write a program that determines if the number entered by the user is an odd or even number.
 #include <iostream>
-double base, height;
 int getValidatedInteger(const std::string &prompt)
 {
     std::string temp;

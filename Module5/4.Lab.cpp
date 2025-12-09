@@ -1,3 +1,6 @@
+/*4.Write a program that requests for a number and then displays the entered number to the
+screen. Refer to the sample program output below.
+*/
 #include <iostream>
 using namespace std;
 double getValidatedDouble(const std::string &prompt)

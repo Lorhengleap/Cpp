@@ -1,4 +1,5 @@
-
+/*11.Create a program that requests for two numbers and then displays the difference of the two
+numbers. (Reminder: Difference is always a positive value)*/
 #include <iostream>
 using namespace std;
 double getValidatedDouble(const std::string &prompt)

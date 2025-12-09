@@ -1,3 +1,4 @@
+/*7.Write a program that calculates the Area of a Trapezium.*/
 #include <iostream>
 using namespace std;
 double getValidatedDouble(const std::string &prompt)

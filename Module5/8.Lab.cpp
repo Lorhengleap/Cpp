@@ -1,4 +1,4 @@
-
+/*8.Write a program that calculates the Average of 2 test marks entered.*/
 #include <iostream>
 double getValidatedDouble(const std::string &prompt)
 {

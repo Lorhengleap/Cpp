@@ -1,4 +1,6 @@
-
+/*12.Write a program by modifying the solution for Question 8 (Calculates the Average of two test
+marks). The program will first determine which test mark is higher, before calculating and
+displaying the average of these two test marks.*/
 #include <iostream>
 using namespace std;
 double getValidatedDouble(const std::string &prompt)

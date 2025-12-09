@@ -1,3 +1,4 @@
+/*6.Create a program that calculates the Perimeter of a Square.*/
 #include <cmath>
 #include <iostream>
 using namespace std;
